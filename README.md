@@ -1,70 +1,53 @@
-# Getting Started with Create React App
+# 🌰 Nutty Diary (나만의 감정 일기장)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+React 기반 감정 기록 웹 서비스입니다.  
+감정 선택 → 일기 작성 → 로컬 저장 → 다시 확인을 할 수 있는 간단한 감정 일기 웹앱입니다.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 주요 기능
+-  감정 선택 UI
+-  일기 작성 및 수정
+-  LocalStorage를 활용한 데이터 저장
+-  반응형 UI
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠 기술 스택
+- React
+- JavaScript
+- CSS Modules (또는 styled-components/whatever)
+- LocalStorage
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧠 트러블 슈팅
+| 문제 | 해결 |
+| --- | --- |
+| 새로고침 시 데이터 유실 | useEffect + localStorage 동기화 적용 |
+| 감정 선택 시 리렌더링 최적화 | React Hooks 및 state 관리 개선 |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 배포 주소
+👉 https://my-diary-peach.vercel.app
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## GitHub Repository
+👉 https://github.com/yeonhan33/my-diary
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📸 미리보기
 
-### `npm run eject`
+<img width="1827" height="917" alt="미니플젝_캘린더화면" src="https://github.com/user-attachments/assets/3d40d8e2-ce3b-4677-93bc-9b462007883e" />
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+<img width="1791" height="923" alt="스크린샷 2025-09-28 193958" src="https://github.com/user-attachments/assets/4897623a-26d8-40c9-b8b9-b00547e0b0b6" />
+<img width="812" height="906" alt="스크린샷 2025-09-28 185222" src="https://github.com/user-attachments/assets/952eb328-208c-4e8f-a8f3-1ddcfa3f969b" />
+<img width="761" height="753" alt="스크린샷 2025-09-28 194044" src="https://github.com/user-attachments/assets/689840b4-183c-4c9a-936e-5707a2c9643d" />
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 회고
+- 로컬 저장 기능을 구현하며 클라이언트 상태 관리에 대해 이해
+- UI/UX 구조를 직접 설계하며 컴포넌트 분리 능력 향상
+- 배포 과정(Vercel)을 경험해 CI/CD 흐름 이해
