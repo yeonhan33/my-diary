@@ -1,0 +1,135 @@
+/* 전체 캘린더 */
+.calendar {
+  width: 500px;
+  margin: 40px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: system-ui, "Segoe UI", sans-serif;
+  transition: all 0.3s ease;
+  flex-shrink: 0; 
+}
+
+.calendar-view {
+  width: 100%;
+}
+
+/* 헤더 */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fcf6ec;
+  color: #6B6D6D;
+  padding: 10px 14px;
+  font-weight: 100;
+}
+
+.calendar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* 이모지, 월, 년도 간격 */
+}
+
+.calendar-emoji {
+  font-size: 28px; /* 🌰 크기 */
+}
+
+.calendar-month {
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.calendar-year {
+  font-size: 18px;
+  color: #888;
+  margin-left: 6px; 
+  align-self: flex-end; 
+}
+
+.calendar-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.calendar-navbtn {
+  background: none;
+  border: none;
+  color: #6B6D6D;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 1px 1px;
+}
+.calendar-navbtn:hover {
+  transform: scale(1.15);
+}
+
+/* 요일 줄 */
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-weight: 600;
+  font-size: 14px;
+}
+.calendar-days .calendar-col {
+  text-align: center;
+  color: #6B6D6D;
+  font-size: 15px;
+  font-weight: 300;
+  padding: 10px 0;
+}
+
+/* 날짜 영역 */
+.calendar-body {
+  display: grid;
+  grid-auto-rows: 1fr;
+}
+.calendar-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+/* 날짜 셀 */
+.calendar-cell {
+  height: 60px;
+  border: 1px solid #f4f4f4;
+  border-radius: 35%;
+  position: relative;
+  margin: 3%;
+  margin-top: 10%;
+  cursor: pointer;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+.calendar-cell.valid:hover {
+  background: #d0d0d0;
+  transform: translateY(-1px);
+}
+.calendar-cell.disabled .calendar-text {
+  color: #bbb;
+}
+.calendar-cell.selected {
+  background: #d0d0d0;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* 날짜 숫자 + 아이콘 */
+.calendar-cell .calendar-text {
+  position: absolute;
+  top: 12px;  
+  left: 12px; 
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  flex-direction: column; 
+  align-items: flex-start; 
+  gap: 2px; 
+}
+.calendar-cell .calendar-text span:first-child {
+  font-size: 14px;
+}
+
+.calendar-cell .diary-icon {
+  font-size: 14px;
+  line-height: 1;
+}

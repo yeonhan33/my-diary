@@ -1,0 +1,118 @@
+/* overlay: 화면 전체, flex로 완전 중앙 정렬 */
+.diary-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.35);
+  z-index: 10000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* slide: 중앙 팝업 카드 */
+.diary-slide {
+  width: 600px;
+  max-width: 95%;
+  height: 90vh;
+  max-height: 85vh;
+
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+/* 상단 날짜 */
+.diary-slide h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* 본문 입력 영역 */
+.diary-body {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 6px;
+}
+
+.diary-title,
+.diary-content {
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  background: #fff;
+  outline: none;
+}
+
+.diary-title {
+  height: 40px;
+}
+
+.diary-content {
+  min-height: 220px;
+  resize: vertical;
+  overflow: auto;
+}
+
+/* 감정 영역 */
+.diary-emotions {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.diary-emotions h4 {
+  color: #6B6D6D;
+}
+
+.emotion-list {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.emotion-btn {
+  font-size: 1.6rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.emotion-btn.selected {
+  transform: scale(1.25);
+}
+
+/* 버튼 영역 */
+.diary-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.save-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #6B6D6D;
+  color: #fff;
+  cursor: pointer;
+}
+.cancel-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ccc;
+  cursor: pointer;
+}
